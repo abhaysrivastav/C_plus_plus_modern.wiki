@@ -29,4 +29,12 @@
 * Cannot be null. 
 * Once initialized can't be made to refer to a different variable.
 * Very useful as function Parameter.
-* 
+
+### When to use pointers vs reference parameters:
+* Pass-by-value:
+    * When the function does not  modify the actual parameter.
+    * The Parameter is small and efficient to copy.
+* Pass-by-reference:
+    *  When the function does modify the actual parameter.
+    * The Parameter is expensive to copy.
+    * Its OK to the ptr to point to nullptr.
