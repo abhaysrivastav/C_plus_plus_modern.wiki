@@ -32,9 +32,20 @@
 
 ### When to use pointers vs reference parameters:
 * Pass-by-value:
-    * When the function does not  modify the actual parameter.
+    * When the function does not modify the actual parameter.
     * The Parameter is small and efficient to copy.
 * Pass-by-reference:
     *  When the function does modify the actual parameter.
     * The Parameter is expensive to copy.
     * Its OK to the ptr to point to nullptr.
+
+## Implementing member functions 
+* Members methods have access to member attributes.
+    * So we don't need to pass them as arguments. 
+* Can be implemented inside the class declaration. 
+    * Implicitly inline.
+
+* Can be implemented outside the class declaration.
+    * Need to use _**Class_name::method_name**_
+
+
