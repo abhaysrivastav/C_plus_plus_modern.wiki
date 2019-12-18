@@ -48,4 +48,32 @@
 * Can be implemented outside the class declaration.
     * Need to use _**Class_name::method_name**_
 
+## Constructor Initialization List:
+
+   * are more efficient
+   * initialization list immediately follows the parameter list.
+   * Initializes the data members as an object is created. 
+   * order of initialization is the order of declaration in the class.
+
+Reference:
+https://www.geeksforgeeks.org/when-do-we-use-initializer-list-in-c/
+***
+
+## Delegating Constructors: (introduced in C++11)
+
+* Often the code for the constructor is very similar. 
+* Duplicate code leads to errors. 
+* C++ allows delegating constructors.
+    * code for one constructor can call in another in the initialization list. 
+    * Avoids duplicate codes.
+
+* It is very important to note that constructor delegation is different from calling a constructor from inside the body of another constructor, which is not recommended because doing so creates another object and initializes it, without doing anything to the object created by the constructor that called it.
+
+Reference :
+https://www.geeksforgeeks.org/constructor-delegation-c/
+
+
+
+
+
 
