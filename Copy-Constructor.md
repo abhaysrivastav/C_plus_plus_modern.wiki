@@ -42,6 +42,37 @@ enemy = create_enemy();
 * Use STL Classes as they already provide copy constructor.
 * Avoid using raw pointer data members if possible.
  
- 
+ ## Declaring the copy constructor
 
+`Type::Type(const Type &source);`
 
+`Player::Player(const Player &source);`
+
+`Account :: Account(const Account &source);`
+
+## Implementing the copy constructor:
+`Type::Type(const Type &source){`
+
+    `// Code to initialization list to copy the object`
+
+`}`
+
+`Player::Player(const Player&source) : name{source.name}, health{source.health}, xp{source.xp}{}`
+
+## Default copy constructor
+
+* memberwise copy.
+* Each data member is copied from the source object.
+* The pointer is copied what it points to.
+* Problem: When we release the storage in the destructor, the other object still refers to the released storage. 
+
+* A deep copy copies all fields, and makes copies of dynamically allocated memory pointed to by the fields. To make a deep copy, you must write a copy constructor and overload the assignment operator, otherwise, the copy will point to the original, with disastrous consequences.
+
+If an object has pointers to dynamically allocated memory, and the dynamically allocated memory needs to be copied when the original object is copied, then a deep copy is required.
+
+A class that requires deep copies generally needs:
+
+* A constructor to either make an initial allocation or set the pointer to NULL.
+* A destructor to delete the dynamically allocated memory.
+* A copy constructor to make a copy of the dynamically allocated memory.
+* An overloaded assignment operator to make a copy of the dynamically allocated memory.
