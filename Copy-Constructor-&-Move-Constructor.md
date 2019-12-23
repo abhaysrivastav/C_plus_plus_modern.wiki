@@ -76,3 +76,16 @@ A class that requires deep copies generally needs:
 * A destructor to delete the dynamically allocated memory.
 * A copy constructor to make a copy of the dynamically allocated memory.
 * An overloaded assignment operator to make a copy of the dynamically allocated memory.
+
+## Move Constructor:
+* Sometimes when we execute code the compiler creates unnamed temp variable values.
+
+`int total{0};
+
+total = 100 + 200;
+`
+
+* 100 + 200 is evaluated and 300 stored in an unnamed temp value.
+* 300 is then stored in variable total.
+* then temp value is discarded.
+* the same happens with objects as well.
