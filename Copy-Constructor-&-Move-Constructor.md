@@ -89,3 +89,9 @@ total = 100 + 200;
 * 300 is then stored in variable total.
 * then temp value is discarded.
 * the same happens with objects as well.
+
+### When it is useful?
+* Sometimes copy constructor is called many times automatically due to the copy semantics of C++.
+* Copy constructor doing deep copy can have a significant performance bottleneck.
+* C++11 introduced **move** semantics and the **move constructor**, this moves an object rather than copying it.
+* Optional but recommended when you have a raw pointer.
