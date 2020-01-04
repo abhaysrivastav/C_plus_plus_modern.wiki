@@ -17,3 +17,12 @@
 `}`
 
 ` diplay_player_name(villain);` **// Error**
+
+## Static class members 
+* class data members can be declared as static.
+    * A single data member that belongs to class, not the objects. 
+    * Useful to store class-wide information. 
+
+* Class function can be declared as static.
+    * Independent of any object. 
+    * Can be called using the class name.
