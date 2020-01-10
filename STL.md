@@ -33,3 +33,6 @@ Containers-Common
 | size  | Return the number of elements in the container |
 | empty  | Return boolean|
 | insert | Insert an element into the container|
+| operator< operator<= | Return boolean-compare contents of 2 containers|
+| operator> operator>=  |Return boolean-compare contents of 2 containers|
+| operator== operator!=| Return boolean-contents of 2 containers are equal or not|
