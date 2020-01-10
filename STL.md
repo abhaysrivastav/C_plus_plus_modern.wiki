@@ -29,7 +29,7 @@ Containers-Common
 | Move Constructor  | Move the existing container to new container|
 | Destructor  | Destroy a container|
 | Copy Assignment (operator =)  | copy one container to another|
-| Move Constructor (operator =) | move one container to another|
+| Move Assignment (operator =) | move one container to another|
 | size  | Return the number of elements in the container |
 | empty  | Return boolean|
 | insert | Insert an element into the container|
