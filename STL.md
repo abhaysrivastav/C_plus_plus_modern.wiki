@@ -36,3 +36,35 @@ Containers-Common
 | operator< operator<= | Return boolean-compare contents of 2 containers|
 | operator> operator>=  |Return boolean-compare contents of 2 containers|
 | operator== operator!=| Return boolean-contents of 2 containers are equal or not|
+
+## Iterators
+* Allows abstracting an arbitrary container as a sequence of the element.
+* They are objects that work like pointers by design.
+* Most container classes can be traversed with an iterator. 
+
+* Iterator must be declared based on the container type they will iterate over. 
+
+` conatiner_type::iterator iterator_name`
+
+`vector<int>::iterator it1;`
+
+`list<string>::iterator it2;`
+
+`map<string, string>::iterator it3;`
+
+`set<char>::iterator it4;`
+
+### Using iterators:
+
+`std::vector<int> vec{1, 2, 3};`
+
+`vec<int>::iterator it = vec.begin();`
+
+`while(it!=vec.end()){`
+
+    `std::cout << *it << endl;`
+
+    `++it;`
+
+`}`
+
